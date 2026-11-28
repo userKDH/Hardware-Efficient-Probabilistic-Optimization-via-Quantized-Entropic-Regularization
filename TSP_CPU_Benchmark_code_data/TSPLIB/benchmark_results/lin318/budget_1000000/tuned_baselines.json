@@ -1,0 +1,180 @@
+{
+  "chosen": {
+    "ILS": {
+      "stall_factor": 16.0
+    },
+    "GA": {
+      "population": 32,
+      "mutation": 0.3,
+      "tournament": 5,
+      "crossover": 0.9,
+      "elite": 2
+    },
+    "ACO": {
+      "ants": 16,
+      "alpha": 1,
+      "beta": 4.0,
+      "rho": 0.3,
+      "candidate_size": 20,
+      "local_factor": 2
+    }
+  },
+  "all": [
+    {
+      "method": "ILS",
+      "score": 0.20932570368079184,
+      "median": 0.19139165814080755,
+      "q90": 0.22725974922077613,
+      "num_seeds": 10,
+      "params": "{\"stall_factor\": 3.0}"
+    },
+    {
+      "method": "ILS",
+      "score": 0.11820052820671441,
+      "median": 0.11055461705013206,
+      "q90": 0.12584643936329676,
+      "num_seeds": 10,
+      "params": "{\"stall_factor\": 8.0}"
+    },
+    {
+      "method": "ILS",
+      "score": 0.0863546598777035,
+      "median": 0.0814913512098789,
+      "q90": 0.09121796854552809,
+      "num_seeds": 10,
+      "params": "{\"stall_factor\": 16.0}"
+    },
+    {
+      "method": "GA",
+      "score": 0.8532168264769564,
+      "median": 0.8395393656760808,
+      "q90": 0.866894287277832,
+      "num_seeds": 10,
+      "params": "{\"population\": 32, \"mutation\": 0.1, \"tournament\": 3, \"crossover\": 0.9, \"elite\": 2}"
+    },
+    {
+      "method": "GA",
+      "score": 0.9052915843822122,
+      "median": 0.8831759023531371,
+      "q90": 0.9274072664112875,
+      "num_seeds": 10,
+      "params": "{\"population\": 32, \"mutation\": 0.1, \"tournament\": 5, \"crossover\": 0.9, \"elite\": 2}"
+    },
+    {
+      "method": "GA",
+      "score": 0.4261367151252706,
+      "median": 0.4049108948583121,
+      "q90": 0.4473625353922292,
+      "num_seeds": 10,
+      "params": "{\"population\": 32, \"mutation\": 0.3, \"tournament\": 3, \"crossover\": 0.9, \"elite\": 2}"
+    },
+    {
+      "method": "GA",
+      "score": 0.38006852411430203,
+      "median": 0.35903780722834233,
+      "q90": 0.4010992410002617,
+      "num_seeds": 10,
+      "params": "{\"population\": 32, \"mutation\": 0.3, \"tournament\": 5, \"crossover\": 0.9, \"elite\": 2}"
+    },
+    {
+      "method": "GA",
+      "score": 0.8561219634062195,
+      "median": 0.8339955744842846,
+      "q90": 0.8782483523281543,
+      "num_seeds": 10,
+      "params": "{\"population\": 64, \"mutation\": 0.1, \"tournament\": 3, \"crossover\": 0.9, \"elite\": 2}"
+    },
+    {
+      "method": "GA",
+      "score": 0.8734837850055914,
+      "median": 0.8436198815103857,
+      "q90": 0.903347688500797,
+      "num_seeds": 10,
+      "params": "{\"population\": 64, \"mutation\": 0.1, \"tournament\": 5, \"crossover\": 0.9, \"elite\": 2}"
+    },
+    {
+      "method": "GA",
+      "score": 0.5237752504223274,
+      "median": 0.4931713816650408,
+      "q90": 0.554379119179614,
+      "num_seeds": 10,
+      "params": "{\"population\": 64, \"mutation\": 0.3, \"tournament\": 3, \"crossover\": 0.9, \"elite\": 2}"
+    },
+    {
+      "method": "GA",
+      "score": 0.4093780484903281,
+      "median": 0.38424659163910635,
+      "q90": 0.43450950534154986,
+      "num_seeds": 10,
+      "params": "{\"population\": 64, \"mutation\": 0.3, \"tournament\": 5, \"crossover\": 0.9, \"elite\": 2}"
+    },
+    {
+      "method": "ACO",
+      "score": 0.2852792119726855,
+      "median": 0.2852792119726855,
+      "q90": 0.2852792119726855,
+      "num_seeds": 10,
+      "params": "{\"ants\": 8, \"alpha\": 1, \"beta\": 2.0, \"rho\": 0.1, \"candidate_size\": 20, \"local_factor\": 2}"
+    },
+    {
+      "method": "ACO",
+      "score": 0.2852792119726855,
+      "median": 0.2852792119726855,
+      "q90": 0.2852792119726855,
+      "num_seeds": 10,
+      "params": "{\"ants\": 8, \"alpha\": 1, \"beta\": 2.0, \"rho\": 0.3, \"candidate_size\": 20, \"local_factor\": 2}"
+    },
+    {
+      "method": "ACO",
+      "score": 0.22027766542149468,
+      "median": 0.209807513859478,
+      "q90": 0.23074781698351138,
+      "num_seeds": 10,
+      "params": "{\"ants\": 8, \"alpha\": 1, \"beta\": 4.0, \"rho\": 0.1, \"candidate_size\": 20, \"local_factor\": 2}"
+    },
+    {
+      "method": "ACO",
+      "score": 0.22115682029075162,
+      "median": 0.20903423826405576,
+      "q90": 0.23327940231744745,
+      "num_seeds": 10,
+      "params": "{\"ants\": 8, \"alpha\": 1, \"beta\": 4.0, \"rho\": 0.3, \"candidate_size\": 20, \"local_factor\": 2}"
+    },
+    {
+      "method": "ACO",
+      "score": 0.2852792119726855,
+      "median": 0.2852792119726855,
+      "q90": 0.2852792119726855,
+      "num_seeds": 10,
+      "params": "{\"ants\": 16, \"alpha\": 1, \"beta\": 2.0, \"rho\": 0.1, \"candidate_size\": 20, \"local_factor\": 2}"
+    },
+    {
+      "method": "ACO",
+      "score": 0.2852792119726855,
+      "median": 0.2852792119726855,
+      "q90": 0.2852792119726855,
+      "num_seeds": 10,
+      "params": "{\"ants\": 16, \"alpha\": 1, \"beta\": 2.0, \"rho\": 0.3, \"candidate_size\": 20, \"local_factor\": 2}"
+    },
+    {
+      "method": "ACO",
+      "score": 0.21695614932546575,
+      "median": 0.20904613481167766,
+      "q90": 0.22486616383925384,
+      "num_seeds": 10,
+      "params": "{\"ants\": 16, \"alpha\": 1, \"beta\": 4.0, \"rho\": 0.1, \"candidate_size\": 20, \"local_factor\": 2}"
+    },
+    {
+      "method": "ACO",
+      "score": 0.20417211925099338,
+      "median": 0.19710200099931,
+      "q90": 0.21124223750267673,
+      "num_seeds": 10,
+      "params": "{\"ants\": 16, \"alpha\": 1, \"beta\": 4.0, \"rho\": 0.3, \"candidate_size\": 20, \"local_factor\": 2}"
+    }
+  ],
+  "training_seed_start": 51000,
+  "training_runs": 10,
+  "time_budget_seconds": 0.7396541000052821,
+  "matrix_sha256": "b201d9fcca11584b0f6d896aec059b8d3d4979563ef7d3625a1a04da34131c67"
+}

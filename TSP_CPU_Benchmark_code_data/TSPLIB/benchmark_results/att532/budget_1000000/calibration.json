@@ -1,0 +1,76 @@
+{
+  "method": "M3",
+  "budget_steps_per_restart": 1000000,
+  "m3_restarts": 20,
+  "total_m3_attempts": 20000000,
+  "time_budget_seconds": 0.844806349981809,
+  "calibration_runs": [
+    {
+      "seed": 810000,
+      "elapsed_s": 0.8407204999821261,
+      "best_length": 29733,
+      "operations": 20000000
+    },
+    {
+      "seed": 810001,
+      "elapsed_s": 0.8738871999667026,
+      "best_length": 29637,
+      "operations": 20000000
+    },
+    {
+      "seed": 810002,
+      "elapsed_s": 0.8654439999954775,
+      "best_length": 29888,
+      "operations": 20000000
+    },
+    {
+      "seed": 810003,
+      "elapsed_s": 0.8241815000073984,
+      "best_length": 29553,
+      "operations": 20000000
+    },
+    {
+      "seed": 810004,
+      "elapsed_s": 0.8589480000082403,
+      "best_length": 29557,
+      "operations": 20000000
+    },
+    {
+      "seed": 810005,
+      "elapsed_s": 0.848892199981492,
+      "best_length": 29735,
+      "operations": 20000000
+    },
+    {
+      "seed": 810006,
+      "elapsed_s": 0.8188608000054955,
+      "best_length": 29605,
+      "operations": 20000000
+    },
+    {
+      "seed": 810007,
+      "elapsed_s": 0.8134557000012137,
+      "best_length": 29656,
+      "operations": 20000000
+    },
+    {
+      "seed": 810008,
+      "elapsed_s": 0.8360867999726906,
+      "best_length": 29576,
+      "operations": 20000000
+    },
+    {
+      "seed": 810009,
+      "elapsed_s": 0.8919033000129275,
+      "best_length": 29767,
+      "operations": 20000000
+    }
+  ],
+  "M3_params": {
+    "T0": 77.94937040134664,
+    "T1": 2.2647617977738257,
+    "K": 50,
+    "source": "D:\\dehaokong_work\\P_level\\TSP_other\\att532\\gridsearch_outputs_att532_budget_1000000\\M3\\M3_att532_fine_summary_1000000_+-0.5.csv"
+  },
+  "matrix_sha256": "223a89cfa22277c37e78bf408488df87d02f1705ccf34bd275f6949547d63465"
+}

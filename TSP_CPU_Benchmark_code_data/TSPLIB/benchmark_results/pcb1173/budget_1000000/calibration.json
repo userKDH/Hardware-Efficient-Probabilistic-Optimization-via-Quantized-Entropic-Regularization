@@ -1,0 +1,76 @@
+{
+  "method": "M3",
+  "budget_steps_per_restart": 1000000,
+  "m3_restarts": 20,
+  "total_m3_attempts": 20000000,
+  "time_budget_seconds": 0.8918825000000652,
+  "calibration_runs": [
+    {
+      "seed": 810000,
+      "elapsed_s": 0.8944393999991007,
+      "best_length": 79393,
+      "operations": 20000000
+    },
+    {
+      "seed": 810001,
+      "elapsed_s": 0.8892382000340149,
+      "best_length": 78596,
+      "operations": 20000000
+    },
+    {
+      "seed": 810002,
+      "elapsed_s": 0.9051666999584995,
+      "best_length": 78570,
+      "operations": 20000000
+    },
+    {
+      "seed": 810003,
+      "elapsed_s": 0.8955033000092953,
+      "best_length": 78517,
+      "operations": 20000000
+    },
+    {
+      "seed": 810004,
+      "elapsed_s": 0.8872096000122838,
+      "best_length": 79061,
+      "operations": 20000000
+    },
+    {
+      "seed": 810005,
+      "elapsed_s": 0.897346900019329,
+      "best_length": 79530,
+      "operations": 20000000
+    },
+    {
+      "seed": 810006,
+      "elapsed_s": 0.8914125000010245,
+      "best_length": 78852,
+      "operations": 20000000
+    },
+    {
+      "seed": 810007,
+      "elapsed_s": 0.8770987999741919,
+      "best_length": 78892,
+      "operations": 20000000
+    },
+    {
+      "seed": 810008,
+      "elapsed_s": 0.8923524999991059,
+      "best_length": 78486,
+      "operations": 20000000
+    },
+    {
+      "seed": 810009,
+      "elapsed_s": 0.8854295000201091,
+      "best_length": 79225,
+      "operations": 20000000
+    }
+  ],
+  "M3_params": {
+    "T0": 5.054143913248678,
+    "T1": 0.18965689408857264,
+    "K": 50,
+    "source": "D:\\dehaokong_work\\P_level\\TSP_other\\pcb1173\\gridsearch_outputs_pcb1173_budget_1000000\\M3\\M3_pcb1173_fine_summary_1000000_+-0.5.csv"
+  },
+  "matrix_sha256": "c57407df0de74b34994993d8fbc3f1b98e9742390d70bffb48c9f311378076b2"
+}

@@ -1,0 +1,76 @@
+{
+  "method": "M3",
+  "budget_steps_per_restart": 1000000,
+  "m3_restarts": 20,
+  "total_m3_attempts": 20000000,
+  "time_budget_seconds": 0.5776984500116669,
+  "calibration_runs": [
+    {
+      "seed": 810000,
+      "elapsed_s": 0.5829547999892384,
+      "best_length": 10628,
+      "operations": 20000000
+    },
+    {
+      "seed": 810001,
+      "elapsed_s": 0.577696799999103,
+      "best_length": 10628,
+      "operations": 20000000
+    },
+    {
+      "seed": 810002,
+      "elapsed_s": 0.5801085000275634,
+      "best_length": 10628,
+      "operations": 20000000
+    },
+    {
+      "seed": 810003,
+      "elapsed_s": 0.5734094000072218,
+      "best_length": 10628,
+      "operations": 20000000
+    },
+    {
+      "seed": 810004,
+      "elapsed_s": 0.5835894000483677,
+      "best_length": 10628,
+      "operations": 20000000
+    },
+    {
+      "seed": 810005,
+      "elapsed_s": 0.579764099966269,
+      "best_length": 10628,
+      "operations": 20000000
+    },
+    {
+      "seed": 810006,
+      "elapsed_s": 0.5724043999798596,
+      "best_length": 10628,
+      "operations": 20000000
+    },
+    {
+      "seed": 810007,
+      "elapsed_s": 0.5731645000050776,
+      "best_length": 10628,
+      "operations": 20000000
+    },
+    {
+      "seed": 810008,
+      "elapsed_s": 0.5762813999899663,
+      "best_length": 10628,
+      "operations": 20000000
+    },
+    {
+      "seed": 810009,
+      "elapsed_s": 0.5777001000242308,
+      "best_length": 10628,
+      "operations": 20000000
+    }
+  ],
+  "M3_params": {
+    "T0": 231.0637209969855,
+    "T1": 21.229593663367226,
+    "K": 50,
+    "source": "D:\\dehaokong_work\\P_level\\TSP_other\\att48\\gridsearch_outputs_att48_budget_1000000\\M3\\M3_att48_fine_summary_1000000_+-0.5.csv"
+  },
+  "matrix_sha256": "99c1fc5c866acd5b08e23bd039e5f856a8dc4546fb607209ddb89bfa331fd929"
+}

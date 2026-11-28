@@ -1,0 +1,76 @@
+{
+  "method": "M3",
+  "budget_steps_per_restart": 1000000,
+  "m3_restarts": 20,
+  "total_m3_attempts": 20000000,
+  "time_budget_seconds": 0.725523000000976,
+  "calibration_runs": [
+    {
+      "seed": 810000,
+      "elapsed_s": 0.725836600002367,
+      "best_length": 6581,
+      "operations": 20000000
+    },
+    {
+      "seed": 810001,
+      "elapsed_s": 0.7305240000132471,
+      "best_length": 6544,
+      "operations": 20000000
+    },
+    {
+      "seed": 810002,
+      "elapsed_s": 0.7336707999929786,
+      "best_length": 6608,
+      "operations": 20000000
+    },
+    {
+      "seed": 810003,
+      "elapsed_s": 0.718439899967052,
+      "best_length": 6576,
+      "operations": 20000000
+    },
+    {
+      "seed": 810004,
+      "elapsed_s": 0.725209399999585,
+      "best_length": 6583,
+      "operations": 20000000
+    },
+    {
+      "seed": 810005,
+      "elapsed_s": 0.7163363000145182,
+      "best_length": 6570,
+      "operations": 20000000
+    },
+    {
+      "seed": 810006,
+      "elapsed_s": 0.7274216000223532,
+      "best_length": 6555,
+      "operations": 20000000
+    },
+    {
+      "seed": 810007,
+      "elapsed_s": 0.7221632999717258,
+      "best_length": 6590,
+      "operations": 20000000
+    },
+    {
+      "seed": 810008,
+      "elapsed_s": 0.7274745000177063,
+      "best_length": 6576,
+      "operations": 20000000
+    },
+    {
+      "seed": 810009,
+      "elapsed_s": 0.7086189999827184,
+      "best_length": 6643,
+      "operations": 20000000
+    }
+  ],
+  "M3_params": {
+    "T0": 38.396425776330986,
+    "T1": 8.637530755193534,
+    "K": 50,
+    "source": "D:\\dehaokong_work\\P_level\\TSP_other\\ch150\\gridsearch_outputs_ch150_budget_1000000\\M3\\M3_ch150_fine_summary_1000000_+-0.5.csv"
+  },
+  "matrix_sha256": "63494ae374cea279eabec48e85a03ddc49404442390c706a9e8d6bb6139d7ecb"
+}

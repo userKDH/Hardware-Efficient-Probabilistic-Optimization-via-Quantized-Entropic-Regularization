@@ -1,0 +1,76 @@
+{
+  "method": "M3",
+  "budget_steps_per_restart": 1000000,
+  "m3_restarts": 20,
+  "total_m3_attempts": 20000000,
+  "time_budget_seconds": 0.47970285001792945,
+  "calibration_runs": [
+    {
+      "seed": 810000,
+      "elapsed_s": 0.47933820000616834,
+      "best_length": 2020,
+      "operations": 20000000
+    },
+    {
+      "seed": 810001,
+      "elapsed_s": 0.4779933000099845,
+      "best_length": 2020,
+      "operations": 20000000
+    },
+    {
+      "seed": 810002,
+      "elapsed_s": 0.47984520002501085,
+      "best_length": 2020,
+      "operations": 20000000
+    },
+    {
+      "seed": 810003,
+      "elapsed_s": 0.4725927999825217,
+      "best_length": 2020,
+      "operations": 20000000
+    },
+    {
+      "seed": 810004,
+      "elapsed_s": 0.47956050001084805,
+      "best_length": 2020,
+      "operations": 20000000
+    },
+    {
+      "seed": 810005,
+      "elapsed_s": 0.4752555000013672,
+      "best_length": 2020,
+      "operations": 20000000
+    },
+    {
+      "seed": 810006,
+      "elapsed_s": 0.4859349000034854,
+      "best_length": 2020,
+      "operations": 20000000
+    },
+    {
+      "seed": 810007,
+      "elapsed_s": 0.4998304000473581,
+      "best_length": 2020,
+      "operations": 20000000
+    },
+    {
+      "seed": 810008,
+      "elapsed_s": 0.49805679998826236,
+      "best_length": 2020,
+      "operations": 20000000
+    },
+    {
+      "seed": 810009,
+      "elapsed_s": 0.49420709995320067,
+      "best_length": 2020,
+      "operations": 20000000
+    }
+  ],
+  "M3_params": {
+    "T0": 53.801601702729435,
+    "T1": 15.63166085473345,
+    "K": 50,
+    "source": "D:\\dehaokong_work\\P_level\\TSP_other\\bays29\\gridsearch_outputs_bays29_budget_1000000\\M3\\M3_bays29_fine_summary_1000000_+-0.5.csv"
+  },
+  "matrix_sha256": "b7f40a7d9aa7b5fbdd56c03e2995ccea614f59c9869f2e07e4b99dd62dce9e1e"
+}

@@ -1,0 +1,76 @@
+{
+  "method": "M3",
+  "budget_steps_per_restart": 1000000,
+  "m3_restarts": 20,
+  "total_m3_attempts": 20000000,
+  "time_budget_seconds": 0.7396541000052821,
+  "calibration_runs": [
+    {
+      "seed": 810000,
+      "elapsed_s": 0.7205831000464968,
+      "best_length": 43665,
+      "operations": 20000000
+    },
+    {
+      "seed": 810001,
+      "elapsed_s": 0.7327282000333071,
+      "best_length": 43414,
+      "operations": 20000000
+    },
+    {
+      "seed": 810002,
+      "elapsed_s": 0.7549059000448324,
+      "best_length": 43542,
+      "operations": 20000000
+    },
+    {
+      "seed": 810003,
+      "elapsed_s": 0.7373389999847859,
+      "best_length": 43666,
+      "operations": 20000000
+    },
+    {
+      "seed": 810004,
+      "elapsed_s": 0.7319616000168025,
+      "best_length": 43206,
+      "operations": 20000000
+    },
+    {
+      "seed": 810005,
+      "elapsed_s": 0.7419692000257783,
+      "best_length": 43462,
+      "operations": 20000000
+    },
+    {
+      "seed": 810006,
+      "elapsed_s": 0.7450046000303701,
+      "best_length": 43086,
+      "operations": 20000000
+    },
+    {
+      "seed": 810007,
+      "elapsed_s": 0.7682587999734096,
+      "best_length": 42921,
+      "operations": 20000000
+    },
+    {
+      "seed": 810008,
+      "elapsed_s": 0.7548317000037059,
+      "best_length": 43211,
+      "operations": 20000000
+    },
+    {
+      "seed": 810009,
+      "elapsed_s": 0.728555400040932,
+      "best_length": 43004,
+      "operations": 20000000
+    }
+  ],
+  "M3_params": {
+    "T0": 195.91429296718277,
+    "T1": 18.000146516265264,
+    "K": 50,
+    "source": "D:\\dehaokong_work\\P_level\\TSP_other\\lin318\\gridsearch_outputs_lin318_budget_1000000\\M3\\M3_lin318_fine_summary_1000000_+-0.5.csv"
+  },
+  "matrix_sha256": "b201d9fcca11584b0f6d896aec059b8d3d4979563ef7d3625a1a04da34131c67"
+}

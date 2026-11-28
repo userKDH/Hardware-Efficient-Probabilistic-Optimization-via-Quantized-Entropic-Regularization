@@ -1,0 +1,48 @@
+{
+  "timestamp_local": "2026-10-21 16:00:16 +0800",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "python": "3.12.3 | packaged by conda-forge | (main, Apr 15 2024, 18:20:11) [MSC v.1938 64 bit (AMD64)]",
+  "numpy": "1.26.4",
+  "numba": "0.59.1",
+  "psutil": "5.9.0",
+  "logical_cpu_count": 24,
+  "physical_cpu_count": 16,
+  "cpu_model": "Intel64 Family 6 Model 183 Stepping 1, GenuineIntel",
+  "affinity": [
+    1
+  ],
+  "ram_total_gb": 15.71,
+  "ram_available_gb": 4.98,
+  "workload": {
+    "instance": "lin318",
+    "data_dir": "D:\\dehaokong_work\\P_level\\first_review\\TSP_CPU_Benchmark_M3_GA_ILS_Astar_LKH\\TSP_CPU_Benchmark\\TSPLIB",
+    "params_root_dir": "D:\\dehaokong_work\\P_level\\TSP_other",
+    "output_dir": "D:\\dehaokong_work\\P_level\\first_review\\TSP_CPU_Benchmark_M3_GA_ILS_Astar_LKH\\TSP_CPU_Benchmark\\TSPLIB\\benchmark_results",
+    "budget": 1000000,
+    "K": 50,
+    "m3_params_override": null,
+    "algorithms": [
+      "M3",
+      "ILS",
+      "GA",
+      "ACO"
+    ],
+    "calibration_runs": 10,
+    "tune_runs": 10,
+    "final_runs": 10,
+    "run_seeds_start": 100,
+    "core_id": 1,
+    "memory_limit_mb": 2048,
+    "astar_max_cities": 29,
+    "lkh_binary": "",
+    "original_python_file": "./ORIGINAL_DO_NOT_EDIT.py",
+    "save_tour_files": false,
+    "m3_restarts": 20,
+    "steps_per_m3_reference": 1
+  },
+  "distance_matrix_sha256": "b201d9fcca11584b0f6d896aec059b8d3d4979563ef7d3625a1a04da34131c67",
+  "distance_matrix_n": 318,
+  "distance_matrix_bytes": 808992,
+  "input_file": "D:\\dehaokong_work\\P_level\\first_review\\TSP_CPU_Benchmark_M3_GA_ILS_Astar_LKH\\TSP_CPU_Benchmark\\TSPLIB\\lin318.tsp.txt",
+  "known_optimum": 42029
+}
