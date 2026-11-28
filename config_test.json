@@ -1,0 +1,31 @@
+{
+  "instance": "test8",
+  "data_dir": "./TSPLIB",
+  "params_root_dir": "./old_scan_results",
+  "output_dir": "./benchmark_results_smoke",
+  "budget": 10000,
+  "K": 50,
+  "m3_params_override": {
+    "T0": 30,
+    "T1": 0.1
+  },
+  "algorithms": [
+    "M3",
+    "ILS",
+    "GA",
+    "ACO",
+    "Astar"
+  ],
+  "calibration_runs": 3,
+  "tune_runs": 2,
+  "final_runs": 3,
+  "run_seeds_start": 100,
+  "core_id": null,
+  "memory_limit_mb": 512,
+  "astar_max_cities": 29,
+  "lkh_binary": "",
+  "original_python_file": "",
+  "save_tour_files": false,
+  "known_optimum": 24,
+  "m3_restarts": 1
+}

@@ -1,0 +1,101 @@
+{
+  "att48": {
+    "1000000": {
+      "T0": 231.0637209969855,
+      "T1": 21.229593663367226,
+      "K": 50,
+      "L": 20000,
+      "matrix_sha256": "99c1fc5c866acd5b08e23bd039e5f856a8dc4546fb607209ddb89bfa331fd929",
+      "calibration_file": "TSPLIB/benchmark_results/att48/budget_1000000/calibration.json",
+      "original_parameter_source": "D:\\dehaokong_work\\P_level\\TSP_other\\att48\\gridsearch_outputs_att48_budget_1000000\\M3\\M3_att48_fine_summary_1000000_+-0.5.csv"
+    }
+  },
+  "att532": {
+    "1000000": {
+      "T0": 77.94937040134664,
+      "T1": 2.2647617977738257,
+      "K": 50,
+      "L": 20000,
+      "matrix_sha256": "223a89cfa22277c37e78bf408488df87d02f1705ccf34bd275f6949547d63465",
+      "calibration_file": "TSPLIB/benchmark_results/att532/budget_1000000/calibration.json",
+      "original_parameter_source": "D:\\dehaokong_work\\P_level\\TSP_other\\att532\\gridsearch_outputs_att532_budget_1000000\\M3\\M3_att532_fine_summary_1000000_+-0.5.csv"
+    }
+  },
+  "bays29": {
+    "1000000": {
+      "T0": 53.801601702729435,
+      "T1": 15.63166085473345,
+      "K": 50,
+      "L": 20000,
+      "matrix_sha256": "b7f40a7d9aa7b5fbdd56c03e2995ccea614f59c9869f2e07e4b99dd62dce9e1e",
+      "calibration_file": "TSPLIB/benchmark_results/bays29/budget_1000000/calibration.json",
+      "original_parameter_source": "D:\\dehaokong_work\\P_level\\TSP_other\\bays29\\gridsearch_outputs_bays29_budget_1000000\\M3\\M3_bays29_fine_summary_1000000_+-0.5.csv"
+    }
+  },
+  "ch150": {
+    "1000000": {
+      "T0": 38.396425776330986,
+      "T1": 8.637530755193534,
+      "K": 50,
+      "L": 20000,
+      "matrix_sha256": "63494ae374cea279eabec48e85a03ddc49404442390c706a9e8d6bb6139d7ecb",
+      "calibration_file": "TSPLIB/benchmark_results/ch150/budget_1000000/calibration.json",
+      "original_parameter_source": "D:\\dehaokong_work\\P_level\\TSP_other\\ch150\\gridsearch_outputs_ch150_budget_1000000\\M3\\M3_ch150_fine_summary_1000000_+-0.5.csv"
+    }
+  },
+  "gil262": {
+    "1000000": {
+      "T0": 11.102580947372816,
+      "T1": 0.7898102326602167,
+      "K": 50,
+      "L": 20000,
+      "matrix_sha256": "208d37ff30c4de6ff7947ec0214a1ec798d9b1747cdae812aefa551d530d0c2e",
+      "calibration_file": "TSPLIB/benchmark_results/gil262/budget_1000000/calibration.json",
+      "original_parameter_source": "D:\\dehaokong_work\\P_level\\TSP_other\\gil262\\gridsearch_outputs_gil262_budget_1000000\\M3\\M3_gil262_fine_summary_1000000_+-0.5.csv"
+    }
+  },
+  "gr202": {
+    "1000000": {
+      "T0": 275.23766765817385,
+      "T1": 10.32830130685351,
+      "K": 50,
+      "L": 20000,
+      "matrix_sha256": "e430e45f2db2bd58b2b9420ddda581b3ea654f161f56c32af7f01dce8a2c894f",
+      "calibration_file": "TSPLIB/benchmark_results/gr202/budget_1000000/calibration.json",
+      "original_parameter_source": "D:\\dehaokong_work\\P_level\\TSP_other\\gr202\\gridsearch_outputs_gr202_budget_1000000\\M3\\M3_gr202_fine_summary_1000000_+-0.5.csv"
+    }
+  },
+  "kroA100": {
+    "1000000": {
+      "T0": 427.01481772482094,
+      "T1": 5.067152508965769,
+      "K": 50,
+      "L": 20000,
+      "matrix_sha256": "cbe14e7d93d611ffa4f1efc9a008e59796f9609ff9997988c82bc406d01b7e0b",
+      "calibration_file": "TSPLIB/benchmark_results/kroA100/budget_1000000/calibration.json",
+      "original_parameter_source": "D:\\dehaokong_work\\P_level\\TSP_other\\kroA100\\gridsearch_outputs_kroA100_budget_1000000\\M3\\M3_kroA100_fine_summary_1000000_+-0.5.csv"
+    }
+  },
+  "lin318": {
+    "1000000": {
+      "T0": 195.91429296718277,
+      "T1": 18.000146516265264,
+      "K": 50,
+      "L": 20000,
+      "matrix_sha256": "b201d9fcca11584b0f6d896aec059b8d3d4979563ef7d3625a1a04da34131c67",
+      "calibration_file": "TSPLIB/benchmark_results/lin318/budget_1000000/calibration.json",
+      "original_parameter_source": "D:\\dehaokong_work\\P_level\\TSP_other\\lin318\\gridsearch_outputs_lin318_budget_1000000\\M3\\M3_lin318_fine_summary_1000000_+-0.5.csv"
+    }
+  },
+  "pcb1173": {
+    "1000000": {
+      "T0": 5.054143913248678,
+      "T1": 0.18965689408857264,
+      "K": 50,
+      "L": 20000,
+      "matrix_sha256": "c57407df0de74b34994993d8fbc3f1b98e9742390d70bffb48c9f311378076b2",
+      "calibration_file": "TSPLIB/benchmark_results/pcb1173/budget_1000000/calibration.json",
+      "original_parameter_source": "D:\\dehaokong_work\\P_level\\TSP_other\\pcb1173\\gridsearch_outputs_pcb1173_budget_1000000\\M3\\M3_pcb1173_fine_summary_1000000_+-0.5.csv"
+    }
+  }
+}
